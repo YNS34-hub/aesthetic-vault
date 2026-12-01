@@ -1,0 +1,40 @@
+{
+  "name": "YNS34 Personal Aesthetic Tokens",
+  "version": "1.0.0",
+  "palette": {
+    "surfaceDeep": "#181512",
+    "surfaceElevated": "#221D18",
+    "surfaceGlass": "rgba(24, 21, 18, 0.72)",
+    "inkIvory": "#F4EFE6",
+    "inkIvorySoft": "rgba(244, 239, 230, 0.72)",
+    "inkIvoryFaint": "rgba(244, 239, 230, 0.45)",
+    "accentMutedGold": "#C5A876",
+    "accentMutedGoldDeep": "#A68957",
+    "borderGoldHairline": "rgba(197, 168, 118, 0.28)",
+    "stoneWarmLight": "#EAE4DA",
+    "stoneHonedMid": "#CEC6B8",
+    "waterLowIron": "#CFE2E6"
+  },
+  "typography": {
+    "serifZh": "'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', Georgia, serif",
+    "serifEn": "'Cormorant Garamond', Georgia, serif",
+    "sans": "'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif",
+    "tracking": {
+      "heroZh": "0.26em",
+      "sectionZh": "0.16em",
+      "eyebrowEn": "0.28em",
+      "italicEn": "0.06em"
+    }
+  },
+  "motion": {
+    "easeArchitectural": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "durationVeilMs": 1050,
+    "durationChapterPauseMs": 3000
+  },
+  "spatial": {
+    "memoryLevitationMeters": 0.35,
+    "eyeHeightMeters": 1.66,
+    "acesExposure": 0.94,
+    "bloomIntensity": 0.085
+  }
+}

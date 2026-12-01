@@ -1,0 +1,54 @@
+:root {
+  /* Core Surfaces */
+  --yns-surface-deep: #181512;
+  --yns-surface-elevated: #221d18;
+  --yns-surface-glass: rgba(24, 21, 18, 0.72);
+
+  /* Typography & Ink */
+  --yns-ink-ivory: #f4efe6;
+  --yns-ink-ivory-soft: rgba(244, 239, 230, 0.72);
+  --yns-ink-ivory-faint: rgba(244, 239, 230, 0.45);
+
+  /* Muted Gold Accents */
+  --yns-gold: #c5a876;
+  --yns-gold-deep: #a68957;
+  --yns-gold-soft: rgba(197, 168, 118, 0.42);
+  --yns-gold-hairline: rgba(197, 168, 118, 0.24);
+
+  /* Architectural Stone */
+  --yns-stone-light: #eae4da;
+  --yns-stone-mid: #cec6b8;
+
+  /* Font Stacks */
+  --yns-serif-zh: 'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', Georgia, serif;
+  --yns-serif-en: 'Cormorant Garamond', Georgia, serif;
+  --yns-sans: 'Inter', 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Motion */
+  --yns-ease-arch: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.yns-title-zh {
+  font-family: var(--yns-serif-zh);
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  color: var(--yns-ink-ivory);
+}
+
+.yns-eyebrow-gold {
+  font-family: var(--yns-serif-en);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--yns-gold);
+}
+
+.yns-curatorial-card {
+  background: var(--yns-surface-glass);
+  border: 1px solid var(--yns-gold-hairline);
+  border-left: 2px solid var(--yns-gold);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: var(--yns-ink-ivory);
+}

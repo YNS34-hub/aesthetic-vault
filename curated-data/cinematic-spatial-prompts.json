@@ -1,0 +1,24 @@
+{
+  "dataset": "curated-cinematic-spatial-prompts",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "spatial-limestone-atrium",
+      "label": "Warm Limestone Architectural Atrium",
+      "mood": "Quiet monumental daylight, soft golden-ivory bounce, honed stone joints",
+      "prompt": "Monumental minimalist museum atrium crafted from warm honed limestone with hairline 2.5m panel joints, soft overhead daylight slots casting gentle rhythmic bands across a satin terrazzo floor, a floating low-iron glass monolith hovering 0.35m above ground, muted champagne gold accents, restrained filmic ACES color grading, no overexposed highlights."
+    },
+    {
+      "id": "documentary-portrait-study",
+      "label": "Archival Documentary Monograph",
+      "mood": "Low-saturation deep taupe, soft vignette edges, Songti & italic gold serif",
+      "prompt": "Editorial archival documentary frame on low-saturation deep taupe background (#181512), weathered paper manuscript and historic monochrome photograph with softly feathered edges, delicate 1px muted gold timeline rule (#C5A876), warm off-white serif typography (#F4EFE6), generous negative space, subtle 35mm film grain."
+    },
+    {
+      "id": "alpine-lake-twilight",
+      "label": "Alpine Road & Quiet Lake Reflection",
+      "mood": "Crisp mountain air, wet asphalt grain, serene mirror lake",
+      "prompt": "Quiet alpine valley road curving beside a calm glacial lake at late afternoon, fine-grain weathered asphalt with subtle shoulder markings, warm amber-gold sunlight grazing distant granite ridges and pine canopy, delicate water ripples reflecting sky and peaks, serene photographic exposure."
+    }
+  ]
+}
