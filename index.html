@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AESTHETIC VAULT · 个人审美体系与设计档案 | Jace (YNS34)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+SC:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #181512;
+      --bg-elev: #221d18;
+      --ink: #f4efe6;
+      --ink-soft: rgba(244, 239, 230, 0.72);
+      --gold: #c5a876;
+      --hairline: rgba(197, 168, 118, 0.28);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 18% 12%, #26211b 0%, var(--bg) 56%, #120f0d 100%);
+      color: var(--ink);
+      font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 64px 28px 96px; }
+    .topbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--hairline);
+      font-family: "Inter", sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+    }
+    .topbar a { color: var(--gold); text-decoration: none; border: 1px solid var(--hairline); padding: 7px 14px; border-radius: 999px; }
+    .topbar a:hover { background: rgba(197, 168, 118, 0.12); }
+    .hero { padding: 68px 0 48px; border-bottom: 1px solid var(--hairline); }
+    .eyebrow {
+      font-family: "Cormorant Garamond", Georgia, serif; font-style: italic;
+      color: var(--gold); font-size: 15px; letter-spacing: 0.16em; margin: 0 0 18px;
+    }
+    h1 {
+      margin: 0; font-size: clamp(32px, 5vw, 56px); font-weight: 400; letter-spacing: 0.22em; line-height: 1.25;
+    }
+    .hero p { max-width: 680px; color: var(--ink-soft); font-size: 15px; margin: 22px 0 0; }
+    section { margin-top: 56px; }
+    .sec-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+      border-bottom: 1px solid var(--hairline); padding-bottom: 12px; margin-bottom: 28px;
+    }
+    .sec-head h2 { margin: 0; font-size: 22px; font-weight: 500; letter-spacing: 0.14em; }
+    .sec-head span { font-family: "Cormorant Garamond", serif; font-style: italic; color: var(--gold); letter-spacing: 0.14em; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+    .swatch {
+      background: var(--bg-elev); border: 1px solid var(--hairline); padding: 14px; cursor: pointer;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+    .swatch:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .chip { height: 74px; border: 1px solid rgba(255, 255, 255, 0.08); margin-bottom: 12px; }
+    .swatch strong { display: block; font-size: 14px; font-weight: 500; letter-spacing: 0.06em; }
+    .swatch code { display: block; font-family: "Inter", monospace; font-size: 11px; color: var(--gold); margin-top: 4px; }
+    .swatch small { display: block; color: var(--ink-soft); font-size: 12px; margin-top: 6px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--bg-elev); border: 1px solid var(--hairline); padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .card h3 { margin: 0; font-size: 17px; font-weight: 500; letter-spacing: 0.08em; }
+    .card p { margin: 0; color: var(--ink-soft); font-size: 13.5px; }
+    .card a { color: var(--gold); text-decoration: none; font-family: "Inter", sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+    .specimens { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    @media (max-width: 720px) { .specimens { grid-template-columns: 1fr; } }
+    .toast {
+      position: fixed; bottom: 24px; right: 24px; padding: 10px 18px; background: #26211b;
+      border: 1px solid var(--gold); color: var(--ink); font-family: "Inter", sans-serif; font-size: 12px;
+      opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <span>YNS34 · Aesthetic Vault</span>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="https://yns34-hub.github.io/">Memory Palace ↗</a>
+        <a href="https://github.com/YNS34-hub/aesthetic-vault">GitHub Repo ↗</a>
+      </div>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">01 · Documentary &amp; Spatial Aesthetic Philosophy</p>
+      <h1>克制之光 · 审美档案馆</h1>
+      <p>
+        个人长期沉淀的视觉、排版与三维空间材质规则库：以米白宋体中文与舒展字距为核心，配合哑金衬线斜体细线与低饱和深棕灰基底，拒绝刺眼白光与廉价霓虹泛光，让空间、声音与文字拥有从容的呼吸感。
+      </p>
+    </div>
+
+    <section>
+      <div class="sec-head">
+        <h2>色彩系统 · Color Tokens</h2>
+        <span>Click swatch to copy HEX</span>
+      </div>
+      <div class="swatches" id="swatches"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>双语排版与材质尺度 · Typography &amp; Spatial Rules</h2>
+        <span>Editorial Hierarchy</span>
+      </div>
+      <div class="specimens">
+        <div class="card">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Typography · Serif &amp; Tracking</p>
+            <h3 style="letter-spacing:0.24em;font-size:21px;">时间切片与静止建筑</h3>
+            <p style="margin-top:10px;">中文标题保持 <code>0.16em–0.26em</code> 舒展字距，英文小标使用 <code>Cormorant Garamond</code> 斜体配 <code>1px</code> 哑金细线；页面大量留白让内容自然透气。</p>
+          </div>
+          <a href="./styles/01-documentary-editorial-profile.md">01-documentary-editorial-profile.md ↗</a>
+        </div>
+        <div class="card">
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Lighting &amp; PBR Restraint</p>
+            <h3>ACES Exposure 0.94 · Soft Falloff</h3>
+            <p style="margin-top:10px;">石材地砖保留片间色差、<code>0.94</code> 哑光灰缝、边缘接触阴影与微弱玻璃反射；户外雪山与森林按真实太阳阴影柔和过渡。</p>
+          </div>
+          <a href="./styles/02-spatial-museum-architecture.md">02-spatial-museum-architecture.md ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2>精选仓库与设计参考 · Curated Links</h2>
+        <span>Living References</span>
+      </div>
+      <div class="cards" id="refs"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast">Copied</div>
+  <script>
+    const tokens = [
+      { name: "深棕灰基底 · Deep Taupe", hex: "#181512", desc: "主背景与沉静暗调空间" },
+      { name: "米白正文 · Warm Ivory", hex: "#F4EFE6", desc: "宋体中文与高可读界面文本" },
+      { name: "哑金细线 · Muted Gold", hex: "#C5A876", desc: "1px 分割线、时间轴与斜体注释" },
+      { name: "暖石浅面 · Warm Limestone", hex: "#EAE4DA", desc: "中庭大厅与展陈石材" },
+      { name: "古铜金属 · Satin Bronze", hex: "#746958", desc: "门框、立柱与展柜压条" }
+    ];
+    const grid = document.getElementById("swatches");
+    const toast = document.getElementById("toast");
+    tokens.forEach((t) => {
+      const el = document.createElement("button");
+      el.className = "swatch";
+      el.style.textAlign = "left";
+      el.style.color = "inherit";
+      el.innerHTML = `<div class="chip" style="background:${t.hex}"></div><strong>${t.name}</strong><code>${t.hex}</code><small>${t.desc}</small>`;
+      el.onclick = () => {
+        navigator.clipboard?.writeText(t.hex);
+        toast.textContent = `Copied ${t.hex}`;
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 1400);
+      };
+      grid.appendChild(el);
+    });
+    fetch("./curated-data/favorite-references.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const box = document.getElementById("refs");
+        data.favoriteRepositories.forEach((repo) => {
+          const c = document.createElement("div");
+          c.className = "card";
+          c.innerHTML = `<div><h3>${repo.name}</h3><p style="margin-top:8px;">${repo.focus}</p></div><a href="${repo.url}" target="_blank" rel="noopener">Open Repository ↗</a>`;
+          box.appendChild(c);
+        });
+      });
+  </script>
+</body>
+</html>

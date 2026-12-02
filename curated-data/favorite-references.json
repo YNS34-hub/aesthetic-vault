@@ -1,0 +1,37 @@
+{
+  "curator": "Jace (YNS34-hub)",
+  "updated": "2026-12-01",
+  "corePhilosophy": {
+    "chineseTypography": "米白宋体风格中文、舒展字距（0.16em–0.26em）、主次留白清晰",
+    "englishSerif": "Cormorant Garamond 哑金斜体衬线小字（#C5A876）+ 1px 细线时间轴与边框",
+    "surfaceAndLight": "低饱和深棕灰底面（#181512）、柔和边缘羽化、节制 ACES 曝光（不滥用刺眼泛光）",
+    "soundAndRhythm": "自然停顿与底音铺垫、慢速镜头推移、低噪音信息图叠加"
+  },
+  "favoriteRepositories": [
+    {
+      "name": "awesome-design",
+      "url": "https://github.com/YNS34-hub/awesome-design",
+      "focus": "Curated DESIGN.md architecture systems & typographic design tokens for coding agents"
+    },
+    {
+      "name": "awesome-gpt-image-2-prompts",
+      "url": "https://github.com/YNS34-hub/awesome-gpt-image-2-prompts",
+      "focus": "Visual composition prompts: portraits, editorial posters, architectural mockups"
+    },
+    {
+      "name": "YNS34-hub.github.io",
+      "url": "https://yns34-hub.github.io/",
+      "focus": "Flagship 3D Memory Palace: limestone atrium, galleries, basketball, cycling, alpine pass & gym"
+    },
+    {
+      "name": "antigravity",
+      "url": "https://yns34-hub.github.io/antigravity/",
+      "focus": "3-space procedural WebGL2 architectural prologue (Atrium, Listening Room, Infinite Corridor)"
+    }
+  ],
+  "cameraAndMaterialPresets": [
+    { "id": "museum-atrium", "fov": 44, "exposure": 0.94, "keyTint": "#FFF3DE", "floorRoughness": 0.34 },
+    { "id": "furka-alpine", "fov": 48, "exposure": 0.96, "keyTint": "#FFEBD0", "skyRayleigh": 1.35 },
+    { "id": "listening-vinyl", "fov": 42, "exposure": 0.92, "keyTint": "#F6DFB8", "woodRoughness": 0.48 }
+  ]
+}
